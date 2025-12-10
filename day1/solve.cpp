@@ -59,8 +59,9 @@ State wouldClickAnalog(const int moveScale, const State state) {
       newState.c++;
     } else if (newState.pos < 0) {
       newState.pos = 99;
+    } else if (newState.pos == 0) {
       newState.c++;
-    } 
+    }
   }
 
   return newState;
